@@ -1,6 +1,5 @@
 ## Golang全般
 - [Goのテストに入門してみよう！](https://future-architect.github.io/articles/20200601/)
-- [Go言語で非同期処理の結果を受け取る](https://qiita.com/najeira/items/47539ab346fa0c00dc62)
 - [Golangのポインタで詰まったので備忘録](https://qiita.com/2san/items/0faa3939d55f8594393a)
 - [Go 言語の値レシーバとポインタレシーバ](https://skatsuta.github.io/2015/12/29/value-receiver-pointer-receiver/)
 - [【Golang】処理時間を計測する方法](https://public-constructor.com/golang-elapsed-time/)
@@ -10,6 +9,7 @@
 - [Effective Go](http://go.shibu.jp/effective_go.html)(日本語訳)
 
 ## チャネル/goroutine
+- [Go言語で非同期処理の結果を受け取る](https://qiita.com/najeira/items/47539ab346fa0c00dc62)
 - [【Go入門】チャネルのrangeとclose()](https://code-graffiti.com/channel-range-and-close-in-golang/)
 - [Go言語初心者がハマりがちなforループ内でのgoroutine（ゴルーチン）](https://free-engineer.life/for-loops-goroutine/)
 - [rangeの無限ループとgoroutine【Go】](https://tech-up.hatenablog.com/entry/2018/12/15/010357)
