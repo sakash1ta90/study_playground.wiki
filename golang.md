@@ -1,6 +1,9 @@
 ## Golang全般
 - [Goのテストに入門してみよう！](https://future-architect.github.io/articles/20200601/)
 - [【Golang】処理時間を計測する方法](https://public-constructor.com/golang-elapsed-time/)
+- [golang の遅いコードをたった1行で高速化するテクニック](https://mattn.kaoriya.net/software/lang/go/20160804131744.htm)
+  - バイトコード出力の参考に
+- [Go の struct は小さくできる(fieldalignment のススメ)](https://mattn.kaoriya.net/software/lang/go/20220127151742.htm)
 
 ## 入門
 - [A Tour of Go](https://go-tour-jp.appspot.com/welcome/1)
