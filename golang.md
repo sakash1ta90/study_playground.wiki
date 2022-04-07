@@ -1,4 +1,5 @@
 ## Golang全般
+- [Effective Go](http://go.shibu.jp/effective_go.html)(日本語訳)
 - [Goのテストに入門してみよう！](https://future-architect.github.io/articles/20200601/)
 - [Go言語で非同期処理の結果を受け取る](https://qiita.com/najeira/items/47539ab346fa0c00dc62)
 - [Golangのポインタで詰まったので備忘録](https://qiita.com/2san/items/0faa3939d55f8594393a)
