@@ -4,6 +4,7 @@
 - [golang の遅いコードをたった1行で高速化するテクニック](https://mattn.kaoriya.net/software/lang/go/20160804131744.htm)
   - バイトコード出力の参考に
 - [Go の struct は小さくできる(fieldalignment のススメ)](https://mattn.kaoriya.net/software/lang/go/20220127151742.htm)
+- [Go言語でJSON内の整数は10進数6桁しか表現できない](https://qiita.com/toast-uz/items/52f0c86716493ad3ca12)
 
 ## 入門
 - [A Tour of Go](https://go-tour-jp.appspot.com/welcome/1)
